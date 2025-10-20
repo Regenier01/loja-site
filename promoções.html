@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promoções - A&O Camisetas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: white;
+            padding: 10px 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .logo {
+            font-size: 24px;
+            background-color: #333;
+            padding: 5px 10px;
+            border-radius: 4px;
+            
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .produtos {
+            display: flex;
+            flex-direction: column; /* empilha um embaixo do outro */
+            align-items /* centraliza horizontalmente */
+            gap: 30px;
+        }
+
+        .card {
+            text-align: center;
+            width: 270px;
+            border-radius: 20px;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .tamanhos {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 10px 0;
+        }
+
+        .tamanhos button {
+            background-color: #888;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .tamanhos button:hover {
+            background-color: #555;
+        }
+
+        .preco {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .btn-carrinho {
+            background-color: #444;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn-carrinho:hover {
+            background-color: #000;
+        }
+
+        footer {
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>Descontos de até 50%</header>
+
+    <nav>
+        <div class="logo">A& O</div>
+        <div>
+            <a href="index.html">Início</a>
+            <a href="#">Tendências</a>
+            <a href="redes sociais.html">Redes Sociais</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2>Promoções Especiais</h2>
+
+        <div class="produtos">
+            <div class="card">
+                <img src="img/camisa_azul.webp" alt="Camiseta Azul">
+                <p>Camiseta Azul 100% Algodão</p>
+                <p><strong><u>50% De Desconto</u></strong></p>
+                <div class="tamanhos">
+                    <button>P</button>
+                    <button>M</button>
+                    <button>G</button>
+                    <button>GG</button>
+                </div>
+                <p class="preco">De R$ 29,90 por R$ 14,95</p>
+                <button class="btn-carrinho">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="card">
+                <img src="img/camisa_vermelha.webp" alt="Camiseta Laranja">
+                <p>Camiseta Laranja 100% Algodão</p>
+                <p><strong><u>30% De Desconto</u></strong></p>
+                <div class="tamanhos">
+                    <button>P</button>
+                    <button>M</button>
+                    <button>G</button>
+                    <button>GG</button>
+                </div>
+                <p class="preco">De R$ 29,99 por R$ 20,99</p>
+                <button class="btn-carrinho">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="card">
+                <img src="img/camisa_preta.webp" alt="Camiseta Preta">
+                <p>Camiseta Preta 100% Algodão</p>
+                <p><strong><u>25% De Desconto</u></strong></p>
+                <div class="tamanhos">
+                    <button>P</button>
+                    <button>M</button>
+                    <button>G</button>
+                    <button>GG</button>
+                </div>
+                <p class="preco">De R$ 39,90 por R$ 29,90</p>
+                <button class="btn-carrinho">Adicionar ao Carrinho</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 A&O Camisetas - Todos os direitos reservados
+    </footer>
+
+</body>
+</html>
